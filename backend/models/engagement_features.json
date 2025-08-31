@@ -1,0 +1,9 @@
+[
+  "playtime_forever_min",
+  "playtime_last2w_min",
+  "playtime_at_review_min",
+  "num_games_owned",
+  "num_reviews_written",
+  "ratio_last2w_total",
+  "ratio_atreview_total"
+]

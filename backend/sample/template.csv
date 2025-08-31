@@ -1,0 +1,4 @@
+﻿player_id,review_text,playtime_forever_min,playtime_last2w_min,playtime_at_review_min,num_games_owned,num_reviews_written,ratio_last2w_total,ratio_atreview_total
+u1,"Great game, but constant crashes after boss.",120,0,60,54,3,,
+u2,"Addictive loop! Love the soundtrack.",800,240,120,120,12,,
+u3,"Boring after an hour. Refund requested.",70,0,45,23,1,,
